@@ -111,13 +111,13 @@
     {
       "id": "logo-blaque-tech",
       "description": "Blaque Tech Logo",
-      "imageUrl": "https://i.ibb.co/r2QMqgJG/Blaque-Tech.png",
+      "imageUrl": "https://picsum.photos/seed/blaquetechlogo/150/60",
       "imageHint": "tech logo"
     },
     {
       "id": "logo-img",
       "description": "IMG Independent Media Group Logo",
-      "imageUrl": "https://i.ibb.co/v64ZGh4m/logo-full-256x.png",
+      "imageUrl": "https://picsum.photos/seed/imglogo/150/60",
       "imageHint": "media group logo"
     }
   ]
